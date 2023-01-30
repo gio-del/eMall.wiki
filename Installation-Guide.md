@@ -11,7 +11,7 @@ docker-compose -v
 ```cmd
 docker -v
 ```
-You should see something like this: ![]('link all'immagine di versioning')
+You should see something like this: ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_version.png)
 
 ### Start the container
 Now that you have Docker and Docker compose installed, clone the repo and execute the following commands:
@@ -28,30 +28,37 @@ In the log of the docker container when you see 'Database is ready to accept con
 Navigate to http://localhost:8080/ (adminer home)
 
 
-Here you will find an authentication page ![link photo adminer auth home page con campi non compilati]
+Here you will find an authentication page ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_home_page.png)
 
 
 Login selecting 'PostgreSQL' as System, 'postgres' as Server, 'postgres' as Username, 'postgresql' as Password and 'eMall' as Database.
-![link photo adminer login page con campi compilati]
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_home_page_compiled.png)
 
 Now you are in the Database. Click SQL Command in the left side. 
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_after_login.png)
 
 In the field just paste the content of db_preparation.js that you will find in the folder ITD/db ![photo dell'albero delle cartelle fino a ITD/db]. 
 
 This file is just a merge of reset, dump and populate that will insert in the database some data useful for you to prove the web app.
 
-Click on Execute ![photo dell'sql command pastato]
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/db_folder_path.png)
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/db_folder_.png)
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_past_preparation.png)
+
+Click on Execute. Done. If you see some errors it's normal, there was an attempt to remove not existing tables and constraints.
 
 ### Use the App
 
-Navigate to http://127.0.0.1:5173/home and enjoy.
+Navigate to http://127.0.0.1:5173/home
 
 ### Registration
 
 - To use the app you need to be authenticated then register an account (Signup) or login (Login). 
 - During the Signup phase it will be asked to insert a code sent via SMS. We DO NOT send it via SMS, we use a mock API.
-- You can find your code in the DB via http:localhost/8080 (as before) selecting the table cpo_code or driver_code (depending on your chose role) - ![photo database select cpo_code / driver_code]. 
-- Or you can find the code in the docker log ![photo sent code to xyz]
+- You can find your code in the DB via http:localhost/8080 (as before) selecting the table cpo_code or driver_code (depending on your chose role)
+- Or you can find the code in the docker log
+
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/sms_code.png)
 
 ### Alternative way (not suggested)
 You should install node.js runtime from [here](https://nodejs.org/en/)
@@ -63,6 +70,7 @@ Then you should execute ```node index.js``` in the server folder to start the se
 In the client folder you should execute ```npm run build``` and then ```node index.cjs```
 
 ### Troubleshoot docker-compose
-If you see an error like this: ![](link photo error docker)
+If you see an error like this:
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_error.png)
 
-Need help? Contact one of us via the mail in the README.md
+***Need help? Contact one of us via the mail in the README.md***
