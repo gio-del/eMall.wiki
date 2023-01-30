@@ -14,6 +14,7 @@ docker -v
 You should see something like this: ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_version.png)
 
 ### Start the container
+
 Now that you have Docker and Docker compose installed, clone the repo and execute the following commands:
 ```cmd
 cd ITD
@@ -35,7 +36,8 @@ Login selecting ***PostgreSQL*** as System, ***postgres*** as Server, ***postgre
 
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_home_page_compiled.png)
 
-Now you are in the Database. Click SQL Command in the left side. 
+Now you are in the Database. Click SQL Command in the left side.
+ 
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_after_login.png)
 
 In the field just paste the content of db_preparation.js that you will find in the folder ITD/db ![photo dell'albero delle cartelle fino a ITD/db]. 
@@ -43,7 +45,9 @@ In the field just paste the content of db_preparation.js that you will find in t
 This file is just a merge of reset, dump and populate that will insert in the database some data useful for you to prove the web app.
 
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/db_folder_path.png)
+
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/db_folder_.png)
+
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_past_preparation.png)
 
 Click on Execute. Done. If you see some errors it's normal, there was an attempt to remove not existing tables and constraints.
@@ -62,6 +66,7 @@ Navigate to http://127.0.0.1:5173/home
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/sms_code.png)
 
 ### Alternative way (not suggested)
+
 You should install node.js runtime from [here](https://nodejs.org/en/)
 
 After cloning the repo, you can execute ```npm i``` in both server and client folder to download the node_modules required.
@@ -71,7 +76,9 @@ Then you should execute ```node index.js``` in the server folder to start the se
 In the client folder you should execute ```npm run build``` and then ```node index.cjs```
 
 ### Troubleshoot docker-compose
+
 If you see an error like this:
+
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_error.png)
 
 ***Need help? Contact one of us via the mail in the README.md***
