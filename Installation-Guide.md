@@ -11,7 +11,9 @@ docker-compose -v
 ```cmd
 docker -v
 ```
-You should see something like this: ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_version.png)
+You should see something like this: 
+
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_version.png)
 
 ### Start the container
 
