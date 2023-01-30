@@ -23,6 +23,7 @@ docker-compose up
 ```
 
 After that you should see
+
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_ok.png)
 
 ### Prepare the DB
