@@ -31,7 +31,8 @@ Navigate to http://localhost:8080/ (adminer home)
 Here you will find an authentication page ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_home_page.png)
 
 
-Login selecting 'PostgreSQL' as System, 'postgres' as Server, 'postgres' as Username, 'postgresql' as Password and 'eMall' as Database.
+Login selecting ***PostgreSQL*** as System, ***postgres*** as Server, ***postgres*** as Username, ***postgresql*** as Password and ***eMall*** as Database.
+
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_home_page_compiled.png)
 
 Now you are in the Database. Click SQL Command in the left side. 
