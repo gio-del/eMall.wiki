@@ -22,6 +22,9 @@ docker-compose build
 docker-compose up
 ```
 
+After that you should see
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_ok.png)
+
 ### Prepare the DB
 
 In the log of the docker container when you see 'Database is ready to accept connection' means that the web app is ready.
