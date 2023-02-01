@@ -87,4 +87,6 @@ If you see an error like this:
 
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_error.png)
 
+It means that the docker daemon necessary to run containers is not up and running. In Windows you just need to open Docker Desktop and it will start automatically.
+
 ***Need help? Contact one of us via the mail in the README.md***
