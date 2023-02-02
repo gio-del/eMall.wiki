@@ -1,6 +1,6 @@
 # Installation Guide
 
-TL;DR: [link video youtube]
+TL;DR: [youtube](https://youtu.be/Ptm87xLZi5s)
 
 ## Install Docker
 Install from [here](https://www.docker.com/). Please be sure before continuing that you started also Docker after the installation. This is needed to start up the Daemon on which the container will run.
