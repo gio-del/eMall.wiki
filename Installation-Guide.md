@@ -13,7 +13,7 @@ docker -v
 ```
 You should see something like this: 
 
-![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_version.png)
+![](https://raw.githubusercontent.com/gio-del/BattistonDeLuciaCurro-swe2/main/.github/wiki/docker_version.png?token=GHSAT0AAAAAABZNXXYGY7ZHZ45WKEWCCBOMY63OH6Q)
 
 ### Start the container
 
@@ -26,7 +26,7 @@ docker-compose up
 
 After that you should see
 
-![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_ok.png)
+![](https://raw.githubusercontent.com/gio-del/BattistonDeLuciaCurro-swe2/main/.github/wiki/docker_ok.png?token=GHSAT0AAAAAABZNXXYHGAHMFRWRQWI6XR6UY63OHWA)
 
 ### Prepare the DB
 
@@ -35,26 +35,26 @@ In the log of the docker container when you see 'Database is ready to accept con
 Navigate to http://localhost:8080/ (adminer home)
 
 
-Here you will find an authentication page ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_home_page.png)
+Here you will find an authentication page ![](https://raw.githubusercontent.com/gio-del/BattistonDeLuciaCurro-swe2/main/.github/wiki/adminer_home_page.png?token=GHSAT0AAAAAABZNXXYHLGVCM5JIJOC7EQOKY63OHNA)
 
 
 Login selecting ***PostgreSQL*** as System, ***postgres*** as Server, ***postgres*** as Username, ***postgresql*** as Password and ***eMall*** as Database.
 
-![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_home_page_compiled.png)
+![](https://raw.githubusercontent.com/gio-del/BattistonDeLuciaCurro-swe2/main/.github/wiki/adminer_home_page_compiled.png?token=GHSAT0AAAAAABZNXXYG3DGB7FAEPZLVFV3EY63OHCQ)
 
 Now you are in the Database. Click SQL Command in the left side.
  
-![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_after_login.png)
+![](https://raw.githubusercontent.com/gio-del/BattistonDeLuciaCurro-swe2/main/.github/wiki/adminer_after_login.png?token=GHSAT0AAAAAABZNXXYGVQTQALQQZGDUH452Y63OGZA)
 
-In the field just paste the content of db_preparation.js that you will find in the folder ITD/db ![photo dell'albero delle cartelle fino a ITD/db]. 
+In the field just paste the content of db_preparation.js that you will find in the folder ITD/db. 
 
 This file is just a merge of reset, dump and populate that will insert in the database some data useful for you to prove the web app.
 
-![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/db_folder_path.png)
+![](https://raw.githubusercontent.com/gio-del/BattistonDeLuciaCurro-swe2/main/.github/wiki/db_folder_path.png?token=GHSAT0AAAAAABZNXXYGN4JGQM2QMWCCDW3KY63OGDA)
 
-![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/db_folder_.png)
+![](https://raw.githubusercontent.com/gio-del/BattistonDeLuciaCurro-swe2/main/.github/wiki/db_folder.png?token=GHSAT0AAAAAABZNXXYG45UAAKCEBWM75262Y63OFZQ)
 
-![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/adminer_past_preparation.png)
+![](https://raw.githubusercontent.com/gio-del/BattistonDeLuciaCurro-swe2/main/.github/wiki/adminer_past_peraparation.png?token=GHSAT0AAAAAABZNXXYGZZ6UVEF4IDRFJCO2Y63OFFA)
 
 Click on Execute. Done. If you see some errors it's normal, there was an attempt to remove not existing tables and constraints.
 
@@ -85,7 +85,7 @@ In the client folder you should execute ```npm run build``` and then ```node ind
 
 If you see an error like this:
 
-![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_error.png)
+![](https://raw.githubusercontent.com/gio-del/BattistonDeLuciaCurro-swe2/main/.github/wiki/docker_error.png?token=GHSAT0AAAAAABZNXXYHATUALOT6VPLXVHGEY63OIWQ)
 
 It means that the docker daemon necessary to run containers is not up and running. In Windows you just need to open Docker Desktop and it will start automatically.
 
