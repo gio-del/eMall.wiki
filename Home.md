@@ -35,7 +35,7 @@ Navigate to http://127.0.0.1:5173/home
 
 ### Two fake account are already created
 - Driver: PhoneNumber = 1231231231 Password = Password17!
-- CPO: email: company@company.xyz Password = Passwrod17!
+- CPO: email: company@company.xyz  Password = Password17!
 
 ### Troubleshoot docker-compose
 
