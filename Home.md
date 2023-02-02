@@ -37,7 +37,7 @@ Navigate to http://127.0.0.1:5173/home
 
 If you see an error like this:
 
-![](https://raw.githubusercontent.com/gio-del/BattistonDeLuciaCurro-swe2/main/.github/wiki/docker_error.png?token=GHSAT0AAAAAABZNXXYHATUALOT6VPLXVHGEY63OIWQ)
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/docker_error.png?raw=true)
 
 It means that the docker daemon necessary to run containers is not up and running. In Windows you just need to open Docker Desktop and it will start automatically.
 
