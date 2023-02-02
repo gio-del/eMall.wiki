@@ -33,9 +33,9 @@ Navigate to http://127.0.0.1:5173/home
 
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/sms_code.png)
 
-### Two fake account are already create
-Driver: PhoneNumber = 1231231231 Password = Password17!
-CPO: email: company@company.xyz Password = Passwrod17!
+### Two fake account are already created
+- Driver: PhoneNumber = 1231231231 Password = Password17!
+- CPO: email: company@company.xyz Password = Passwrod17!
 
 ### Troubleshoot docker-compose
 
