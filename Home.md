@@ -18,5 +18,19 @@ cd itd
 docker-compose build
 docker-compose up
 ```
+It will take a while to pull all the required images and to build the files (up to 10 minutes on the first start up)
+
+### Use the App
+
+Navigate to http://127.0.0.1:5173/home
+
+### Registration
+
+- To use the app you need to be authenticated then register an account (Signup) or login (Login). 
+- During the Signup phase it will be asked to insert a code sent via SMS. We DO NOT send it via SMS, we use a mock API.
+- You can find your code in the DB via http:localhost/8080 (as before) selecting the table cpo_code or driver_code (depending on your chose role)
+- Or you can find the code in the docker log
+
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/sms_code.png)
 
 
