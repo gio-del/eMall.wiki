@@ -10,7 +10,7 @@ Go to the db.js files
 
 ![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/db_conf_pg.png?raw=true)
 
-Change host to 'localhost' and port to '5432'
+Change host to 'localhost' and port to '5433'
 
 ## Run the tests
 
