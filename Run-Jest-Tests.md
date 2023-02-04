@@ -12,3 +12,6 @@ Go to the db.js files
 
 Change host to 'localhost' and port to '5432'
 
+## Run the tests
+
+Open a terminal in the itd/server folder and type ```npm run test```
