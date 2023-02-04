@@ -12,8 +12,9 @@ Now you need a local instance of postgres. This can be from your local machine o
 
 Change the db.js file in itd/server/db to connect to your postgres instance. In particular change host, user, password and port
 
-![](percorso verso db.js)
-![](file db.js (pg))
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/db_conf_file.png?raw=true)
+
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/db_conf_pg.png?raw=true)
 
 Now you need to execute some SQL statements in your DBMS. This can be done via SW like phpMyAdmin, Adminer or pgAdmin.
 
@@ -21,7 +22,7 @@ Create a DB 'eMall' or whatever the name you choose in db.js
 
 Executes SQL statements in the itd/db/db_preparation.sql
 
-![](percorso verso db_preparation.sql)
+![](https://github.com/gio-del/BattistonDeLuciaCurro-swe2/blob/main/.github/wiki/db_preparation_folder.png?raw=true)
 
 Now the DB is ready.
 
