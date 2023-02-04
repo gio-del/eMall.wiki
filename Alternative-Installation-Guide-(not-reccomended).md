@@ -1,8 +1,12 @@
-# Alternative Installation Guide (not reccomended)
+## Install node.js
 
 You should install node.js runtime from [here](https://nodejs.org/en/). A version of node ^16.17.0 is fine.
 
+## Clone the repo and install dependencies
+
 After cloning the repo, you can execute ```npm i``` in both server and client folder to download the node_modules required (dependencies).
+
+## DB Preparation
 
 Now you need a local instance of postgres. This can be from your local machine or from a postgres docker image.
 
@@ -20,6 +24,8 @@ Executes SQL statements in the itd/db/db_preparation.sql
 ![](percorso verso db_preparation.sql)
 
 Now the DB is ready.
+
+## Starting the server and client
 
 Then you should execute ```node index.js``` in the server folder to start the server. This will make the server accessible at http://localhost:3000 and the api at http://localhost:3000/api
 
